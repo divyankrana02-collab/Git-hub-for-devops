@@ -7,5 +7,10 @@
  rm testing.py                                           
  git log -- testing.py                                   
  git restore testing.py   
+<<<<<<< HEAD
  THIS IS NEW LINE
  
+=======
+ THIS IS NEW LINE 
+commit using github
+>>>>>>> f496bf709b9f7bd46cdcecabd880a44a59950768
